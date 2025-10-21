@@ -1,0 +1,58 @@
+{
+  "comparisons": [
+    {
+      "id": "comp-1",
+      "prompt": "Create a modern e-commerce product page with a clean, minimalist design featuring a product image gallery, detailed description, pricing, and add-to-cart functionality",
+      "apps": [
+        {
+          "name": "Version A",
+          "url": "https://example.com/ecommerce-a"
+        },
+        {
+          "name": "Version B",
+          "url": "https://example.com/ecommerce-b"
+        },
+        {
+          "name": "Version C",
+          "url": "https://example.com/ecommerce-c"
+        }
+      ]
+    },
+    {
+      "id": "comp-2",
+      "prompt": "Build a responsive dashboard for project management with task lists, progress charts, team member cards, and activity timeline",
+      "apps": [
+        {
+          "name": "Implementation 1",
+          "url": "https://example.com/dashboard-1"
+        },
+        {
+          "name": "Implementation 2",
+          "url": "https://example.com/dashboard-2"
+        },
+        {
+          "name": "Implementation 3",
+          "url": "https://example.com/dashboard-3"
+        },
+        {
+          "name": "Implementation 4",
+          "url": "https://example.com/dashboard-4"
+        }
+      ]
+    },
+    {
+      "id": "comp-3",
+      "prompt": "Design a social media feed with infinite scroll, post interactions (like, comment, share), user profiles, and real-time updates",
+      "apps": [
+        {
+          "name": "Approach A",
+          "url": "https://example.com/social-a"
+        },
+        {
+          "name": "Approach B",
+          "url": "https://example.com/social-b"
+        }
+      ]
+    }
+  ]
+}
